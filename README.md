@@ -16,7 +16,7 @@
 - **Focus:** Backend engineering, scalable API architecture, and competitive programming.
 - **Core Stack:** C++, Python, FastAPI,JavaScript,Dart .
 - **Frame Work:** React.js, Node.js, FastAPI,Django,Flutter
-- **Tool/Platfrom/Env.:** Git, Github, Gitlab, Docker, Kubernetes,Linux/macOS environments
+- **Tool/Platfrom/Env.:** Git, Github, Gitlab, Docker, Kubernetes,Linux/macOS environments hlo
 - **Databases & Caching:** PostgreSQL, MySQL, MongoDB, Redis
 - **AI & RAG Tooling:** LangChain, LlamaIndex, Vector Databases (e.g., FAISS, Chroma, Pinecone), Hugging Face
 - **API & Testing Tools:** Postman, Swagger / OpenAPI, Pytest
