@@ -14,7 +14,7 @@
 
 ### Profile
 - **Focus:** Backend engineering, scalable API architecture, and competitive programming.
-- **Core Stack:** C++, Python, FastAPI,JavaScript,Dart
+- **Core Stack:** C++, Python, FastAPI,JavaScript,Dart.
 - **Frame Work:** React.js, Node.js, FastAPI,Django,Flutter
 - **Tool/Platfrom/Env.:** Git, Github, Gitlab, Docker, Kubernetes,Linux/macOS environments.
 - **Databases & Caching:** PostgreSQL, MySQL, MongoDB, Redis.
