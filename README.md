@@ -18,10 +18,10 @@
 - **Frame Work:** React.js, Node.js, FastAPI,Django,Flutter. 
 - **Tool/Platfrom/Env.:** Git, Github, Gitlab, Docker, Kubernetes,Linux/macOS environments.
 - **Databases & Caching:** PostgreSQL, MySQL, MongoDB, Redis.
-- **AI & RAG Tooling:** LangChain, LlamaIndex, Vector Databases (e.g., FAISS, Chroma, Pinecone), Hugging Face.
+- **AI & RAG Tooling:** LangChain, LlamaIndex, Vector Databases (e.g., FAISS, Chroma, Pinecone), Hugging Face. 
 - **API & Testing Tools:** Postman, Swagger / OpenAPI, Pytest.
 
-- **Current Work:** Strengthening data structures, algorithms, and system design fundamentals.
+- **Current Work:** Strengthening data structures, algorithms, and system design fundamentals. 
 
 ---
 
